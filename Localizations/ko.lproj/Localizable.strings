@@ -1,0 +1,8 @@
+"Default input source for %@" = "%@의 기본 입력기";
+"None" = "지정 안 함";
+"Saved Rules" = "저장된 규칙";
+"(No rules yet)" = "(없음)";
+"%@ → %@   (click to remove)" = "%@ → %@   (클릭해서 삭제)";
+"Launch at Login" = "로그인 시 자동 실행";
+"Quit InputKeeper" = "InputKeeper 종료";
+"Couldn’t change Launch at Login" = "로그인 시 자동 실행을 바꾸지 못했어요";

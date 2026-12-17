@@ -1,0 +1,8 @@
+"Default input source for %@" = "%@ のデフォルト入力ソース";
+"None" = "指定しない";
+"Saved Rules" = "保存したルール";
+"(No rules yet)" = "(ルールなし)";
+"%@ → %@   (click to remove)" = "%@ → %@   (クリックで削除)";
+"Launch at Login" = "ログイン時に起動";
+"Quit InputKeeper" = "InputKeeper を終了";
+"Couldn’t change Launch at Login" = "ログイン時の起動を変更できませんでした";

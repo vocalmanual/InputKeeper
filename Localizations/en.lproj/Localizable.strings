@@ -1,0 +1,8 @@
+"Default input source for %@" = "Default input source for %@";
+"None" = "None";
+"Saved Rules" = "Saved Rules";
+"(No rules yet)" = "(No rules yet)";
+"%@ → %@   (click to remove)" = "%@ → %@   (click to remove)";
+"Launch at Login" = "Launch at Login";
+"Quit InputKeeper" = "Quit InputKeeper";
+"Couldn’t change Launch at Login" = "Couldn’t change Launch at Login";

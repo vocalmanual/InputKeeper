@@ -1,0 +1,8 @@
+"Default input source for %@" = "%@ 的預設輸入法";
+"None" = "不指定";
+"Saved Rules" = "已儲存的規則";
+"(No rules yet)" = "(尚無規則)";
+"%@ → %@   (click to remove)" = "%@ → %@   (按一下以刪除)";
+"Launch at Login" = "登入時啟動";
+"Quit InputKeeper" = "結束 InputKeeper";
+"Couldn’t change Launch at Login" = "無法更改「登入時啟動」";

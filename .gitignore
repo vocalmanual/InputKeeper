@@ -1,0 +1,9 @@
+.DS_Store
+*.orig
+# 빌드 결과물
+InputKeeper.app/
+AppIcon.icns
+build/
+DerivedData/
+xcuserdata/
+*.xcarchive
